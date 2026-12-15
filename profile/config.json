@@ -1,0 +1,49 @@
+{
+  "username": "AliRaza-Dev678",
+  "fullName": "Ali Raza Baloch",
+  "headerName": "ALI RAZA",
+  "role": "Full-stack AI engineer",
+  "focus": "Voice agents, RAG chat and workflow automation",
+  "location": "Bahawalpur, Pakistan",
+  "intro": [
+    "I build software that does something useful with AI. My recent projects include a multilingual voice agent that books hotel rooms, a chatbot that answers from official university documents, and a workspace app that helps teams track their projects and tasks.",
+    "If you’re hiring for AI or backend engineering, or need help building a voice agent or workflow automation, I’d like to hear from you."
+  ],
+  "links": [
+    { "label": "Portfolio", "url": "https://ali-raza-engineer.vercel.app/" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/aliraza-aiengineer/" },
+    { "label": "Email", "url": "mailto:aliraza.ai.dev3@gmail.com" }
+  ],
+  "about": [
+    { "message": "exploring RAG that checks its own evidence", "date": "now" },
+    { "message": "published a GoHighLevel real estate CRM snapshot", "date": "Oct 2026" },
+    { "message": "published Zara, a trilingual hotel voice agent", "date": "Oct 2026" },
+    { "message": "started the AI workspace platform", "date": "Jul 2026" },
+    { "message": "published the IUB RAG chatbot", "date": "Jun 2026" },
+    { "message": "init: BS Software Engineering, IUB", "date": "2023" }
+  ],
+  "stack": ["Python", "FastAPI", "LangChain", "LangGraph", "LiveKit", "React", "Next.js", "TypeScript", "PostgreSQL", "Redis", "Celery", "Docker", "n8n", "Make", "GoHighLevel", "Streamlit"],
+  "hideLanguages": ["HTML", "CSS", "Jupyter Notebook", "Dockerfile", "Mako", "Shell", "Batchfile", "PowerShell"],
+  "projects": [
+    { "repo": "Ai_Powered_Workspace_Management_Platform", "name": "AI Workspace Platform", "card": true, "language": "Python", "tags": ["FastAPI", "React", "Celery"],
+      "short": "Team workspace with role-based access, live updates and AI-generated insights.",
+      "long": "A team workspace with role-based access, WebSocket updates, background reports, and AI-generated insights. Built with FastAPI, React, PostgreSQL, Redis, and Celery." },
+    { "repo": "Hotel_Voice_Agent-Zara-", "name": "Zara Hotel Voice Agent", "card": true, "language": "Python", "tags": ["LiveKit", "n8n", "WhatsApp"],
+      "short": "Receptionist that checks rooms and takes bookings in Urdu, English or Spanish.",
+      "long": "A LiveKit receptionist that checks room availability, takes reservations in Urdu, English, or Spanish, and sends WhatsApp confirmations through n8n." },
+    { "repo": "IUB-RAG-CHATBOT", "name": "IUB RAG Chatbot", "card": true, "language": "Python", "tags": ["LangChain", "pgvector", "Streamlit"],
+      "short": "Answers admissions and faculty questions from official university PDFs.",
+      "long": "A chatbot that answers admissions and faculty questions using official university PDFs, LangChain, and pgvector." },
+    { "repo": "GHL-Real_Estate_Snapshot", "name": "Real Estate CRM Snapshot", "card": true, "language": "GoHighLevel", "tags": ["14 workflows", "CRM"],
+      "short": "Reusable setup for lead qualification, booking, follow-up and no-show recovery.",
+      "long": "A reusable GoHighLevel setup with 14 workflows for lead qualification, booking, follow-up, and no-show recovery." },
+    { "repo": "My-Assistant-Gpt-Clone-", "name": "Streaming AI Chat Assistant",
+      "long": "A chat app with streamed responses, persistent conversations, and stop and regenerate controls. Built with LangGraph, FastAPI, and React." },
+    { "repo": "n8n-Personal-Agent", "name": "n8n Personal Assistant",
+      "long": "An assistant that connects Calendar, Gmail, Docs, and Sheets for scheduling, document creation, and expense tracking." }
+  ],
+  "outro": [
+    "I’m exploring how retrieval workflows can check the evidence before answering. My [Self-RAG notebook](https://github.com/AliRaza-Dev678/Self-RAG-Langgraph) explores self-checking, and my [Corrective RAG notebook](https://github.com/AliRaza-Dev678/CRAG-Corrective-RAG-Langgraph) explores what to do when the first set of results is weak.",
+    "I study software engineering at The Islamia University of Bahawalpur and previously completed machine learning internships with Developers Hub Corporation and CodeAlpha."
+  ]
+}
